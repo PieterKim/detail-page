@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Detail Page Transformer Importer",
+  "version": "0.1.0",
+  "description": "Imports text and image assets from the current product detail page.",
+  "action": {
+    "default_title": "Import current page",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": ["http://localhost:4174/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}

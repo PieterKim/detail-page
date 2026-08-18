@@ -1,0 +1,62 @@
+:root {
+  font-family: Arial, "Noto Sans KR", sans-serif;
+  color: #243328;
+}
+body {
+  width: 280px;
+  margin: 0;
+  background: #f8f8f5;
+}
+main {
+  padding: 18px;
+}
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+p {
+  margin: 8px 0 15px;
+  color: #697386;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.button-stack {
+  display: grid;
+  gap: 8px;
+}
+button {
+  width: 100%;
+  height: 38px;
+  color: #fff;
+  background: #234f42;
+  border: 0;
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+button.secondary {
+  color: #234f42;
+  background: #e6f0eb;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+output {
+  display: block;
+  min-height: 18px;
+  margin-top: 11px;
+  color: #5d6979;
+  font-size: 11px;
+  line-height: 1.4;
+}
+output.error {
+  color: #c34e40;
+}
+.guide {
+  display: block;
+  margin-top: 10px;
+  color: #697386;
+  font-size: 11px;
+  line-height: 1.45;
+}
